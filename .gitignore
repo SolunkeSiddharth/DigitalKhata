@@ -1,0 +1,15 @@
+node_modules/
+.env
+.env.*
+*.pem
+*.key
+*.p12
+*.json
+*.map
+*.log
+*.zip
+*.pdf
+*.db
+*.sqlite
+*.bak
+src/
